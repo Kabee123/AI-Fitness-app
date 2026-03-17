@@ -1,0 +1,402 @@
+[
+  {
+    "id": "1",
+    "name": "Barbell Bench Press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "movement_pattern": "horizontal_press",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": []
+  },
+  {
+    "id": "2",
+    "name": "Incline Dumbbell Press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "movement_pattern": "incline_press",
+    "equipment": "dumbbells",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["shoulder"]
+  },
+  {
+    "id": "3",
+    "name": "Cable Fly",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["shoulders"],
+    "movement_pattern": "horizontal_fly",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "4",
+    "name": "Push-Up",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "movement_pattern": "horizontal_press",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "5",
+    "name": "Dips",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "movement_pattern": "vertical_press",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["shoulder", "elbow"]
+  },
+  {
+    "id": "6",
+    "name": "Pull-Ups",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "shoulders"],
+    "movement_pattern": "vertical_pull",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["shoulder", "elbow"]
+  },
+  {
+    "id": "7",
+    "name": "Barbell Row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "rear_delts"],
+    "movement_pattern": "horizontal_pull",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["lower_back"]
+  },
+  {
+    "id": "8",
+    "name": "Lat Pulldown",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps"],
+    "movement_pattern": "vertical_pull",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "9",
+    "name": "Cable Row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "rear_delts"],
+    "movement_pattern": "horizontal_pull",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "10",
+    "name": "Deadlift",
+    "primary_muscle": "back",
+    "secondary_muscles": ["hamstrings", "glutes", "traps"],
+    "movement_pattern": "hip_hinge",
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "injury_restrictions": ["lower_back", "knee"]
+  },
+  {
+    "id": "11",
+    "name": "Face Pull",
+    "primary_muscle": "back",
+    "secondary_muscles": ["rear_delts", "rotator_cuff"],
+    "movement_pattern": "horizontal_pull",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "12",
+    "name": "Barbell Squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "movement_pattern": "squat",
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "injury_restrictions": ["knee", "lower_back"]
+  },
+  {
+    "id": "13",
+    "name": "Leg Press",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "movement_pattern": "squat",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "injury_restrictions": ["knee"]
+  },
+  {
+    "id": "14",
+    "name": "Bulgarian Split Squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "movement_pattern": "split_squat",
+    "equipment": "dumbbells",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["knee", "ankle"]
+  },
+  {
+    "id": "15",
+    "name": "Leg Extension",
+    "primary_muscle": "quads",
+    "secondary_muscles": [],
+    "movement_pattern": "knee_extension",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "injury_restrictions": ["knee"]
+  },
+  {
+    "id": "16",
+    "name": "Hack Squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes"],
+    "movement_pattern": "squat",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["knee"]
+  },
+  {
+    "id": "17",
+    "name": "Romanian Deadlift",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "lower_back"],
+    "movement_pattern": "hip_hinge",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["lower_back", "hamstring"]
+  },
+  {
+    "id": "18",
+    "name": "Leg Curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [],
+    "movement_pattern": "knee_flexion",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "19",
+    "name": "Nordic Hamstring Curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes"],
+    "movement_pattern": "knee_flexion",
+    "equipment": "bodyweight",
+    "difficulty": "advanced",
+    "injury_restrictions": ["hamstring", "knee"]
+  },
+  {
+    "id": "20",
+    "name": "Good Morning",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["lower_back", "glutes"],
+    "movement_pattern": "hip_hinge",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["lower_back"]
+  },
+  {
+    "id": "21",
+    "name": "Overhead Press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps", "upper_back"],
+    "movement_pattern": "vertical_press",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["shoulder"]
+  },
+  {
+    "id": "22",
+    "name": "Dumbbell Lateral Raise",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [],
+    "movement_pattern": "lateral_raise",
+    "equipment": "dumbbells",
+    "difficulty": "beginner",
+    "injury_restrictions": ["shoulder"]
+  },
+  {
+    "id": "23",
+    "name": "Arnold Press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps"],
+    "movement_pattern": "vertical_press",
+    "equipment": "dumbbells",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["shoulder"]
+  },
+  {
+    "id": "24",
+    "name": "Barbell Curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "movement_pattern": "elbow_flexion",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "injury_restrictions": ["elbow"]
+  },
+  {
+    "id": "25",
+    "name": "Hammer Curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["brachialis", "forearms"],
+    "movement_pattern": "elbow_flexion",
+    "equipment": "dumbbells",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "26",
+    "name": "Tricep Pushdown",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "elbow_extension",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "injury_restrictions": ["elbow"]
+  },
+  {
+    "id": "27",
+    "name": "Skull Crusher",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "movement_pattern": "elbow_extension",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["elbow", "shoulder"]
+  },
+  {
+    "id": "28",
+    "name": "Glute Bridge",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["hamstrings"],
+    "movement_pattern": "hip_extension",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "injury_restrictions": []
+  },
+  {
+    "id": "29",
+    "name": "Hip Thrust",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["hamstrings"],
+    "movement_pattern": "hip_extension",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["lower_back"]
+  },
+  {
+    "id": "30",
+    "name": "Calf Raise",
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "movement_pattern": "ankle_extension",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "injury_restrictions": ["ankle"]
+  },
+  {
+    "id": "31",
+    "name": "Box Jump",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings", "calves"],
+    "movement_pattern": "plyometric",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["knee", "ankle"]
+  },
+  {
+    "id": "32",
+    "name": "Sprint Intervals",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["hamstrings", "glutes", "calves"],
+    "movement_pattern": "running",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["knee", "ankle", "hamstring"]
+  },
+  {
+    "id": "33",
+    "name": "Lateral Bound",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["quads", "calves"],
+    "movement_pattern": "plyometric",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["knee", "ankle"]
+  },
+  {
+    "id": "34",
+    "name": "Medicine Ball Slam",
+    "primary_muscle": "core",
+    "secondary_muscles": ["shoulders", "back"],
+    "movement_pattern": "power",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["lower_back", "shoulder"]
+  },
+  {
+    "id": "35",
+    "name": "Plank",
+    "primary_muscle": "core",
+    "secondary_muscles": ["shoulders"],
+    "movement_pattern": "isometric",
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "injury_restrictions": ["shoulder", "lower_back"]
+  },
+  {
+    "id": "36",
+    "name": "Cable Woodchop",
+    "primary_muscle": "core",
+    "secondary_muscles": ["obliques", "shoulders"],
+    "movement_pattern": "rotation",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["lower_back"]
+  },
+  {
+    "id": "37",
+    "name": "Dumbbell Step-Up",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "movement_pattern": "step",
+    "equipment": "dumbbells",
+    "difficulty": "beginner",
+    "injury_restrictions": ["knee"]
+  },
+  {
+    "id": "38",
+    "name": "Agility Ladder Drills",
+    "primary_muscle": "calves",
+    "secondary_muscles": ["quads", "glutes"],
+    "movement_pattern": "agility",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["ankle"]
+  },
+  {
+    "id": "39",
+    "name": "Broad Jump",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "movement_pattern": "plyometric",
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["knee", "ankle"]
+  },
+  {
+    "id": "40",
+    "name": "Single-Leg RDL",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "lower_back"],
+    "movement_pattern": "hip_hinge",
+    "equipment": "dumbbells",
+    "difficulty": "intermediate",
+    "injury_restrictions": ["hamstring", "ankle"]
+  }
+]
